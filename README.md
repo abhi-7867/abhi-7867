@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="banner.svg" alt="Abhishek Singh - Java Full Stack Developer" width="100%"/>
-</p>
+
 
 # 💫 About Me:
 🚀 I'm currently working on<br>Building scalable Java Full Stack applications using Spring Boot, REST APIs, React.js, and databases.<br>🤝 I'm looking to collaborate on<br>Real-world Java, Spring Boot, Microservices, and Full Stack development projects.<br>🧠 I'm looking for help with<br>Improving my knowledge of System Design, Cloud Deployment, and scalable backend architecture.<br>🌱 I'm currently learning<br>Microservices, Apache Kafka, Redis, Docker, and Cloud technologies.<br>💬 Ask me about<br>Java, Spring Boot, Spring Security, REST APIs, SQL, React.js, JPA/Hibernate, and DSA.

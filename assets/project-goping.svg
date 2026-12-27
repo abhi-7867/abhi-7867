@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 226" width="1200" height="226" role="img"
+     aria-label="GoPing — Sarkari Portal Health Tracker and Smart Exam Co-Pilot">
+  <defs>
+    <linearGradient id="gpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/><stop offset="100%" stop-color="#101B2D"/>
+    </linearGradient>
+    <linearGradient id="gpBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/><stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <filter id="gpGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="1198" height="224" rx="18" fill="url(#gpBg)" stroke="#22D3EE" stroke-opacity="0.32" stroke-width="1.2"/>
+  <rect x="32" y="0" width="220" height="3" rx="1.5" fill="url(#gpBar)"/>
+
+  <!-- Left Content -->
+  <g transform="translate(36, 36)">
+    <text x="0" y="12" fill="#22D3EE" font-size="10.2" font-weight="700" letter-spacing="1.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">01 // FLAGSHIP MICROSERVICES PLATFORM</text>
+    <text x="0" y="45" fill="#F8FAFC" font-size="25" font-weight="800" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">GoPing — Portal Health Tracker &amp; Exam Co-Pilot</text>
+    <text x="0" y="72" fill="#94A3B8" font-size="13.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">Real-time portal telemetry, eligibility matching, SSE status alerts &amp; document validator for Indian students.</text>
+    <g transform="translate(0, 96)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#CBD5E1">
+      <circle cx="4" cy="-4" r="2.6" fill="#22D3EE"/><text x="15" y="0">Spring Cloud Gateway strips spoofed X-User-* headers, checks Redis jwt:blacklist:{jti} &amp; Token Bucket limits</text>
+      <circle cx="4" cy="22" r="2.6" fill="#818CF8"/><text x="15" y="26">Live SSE EventSource monitoring (UP / DEGRADED / DOWN / RECOVERED) + ADMIN DLQ replay panel</text>
+    </g>
+    <g transform="translate(0, 142)">
+      <rect width="68" height="24" rx="12" fill="#0D1117" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="34" y="15.5" text-anchor="middle" fill="#E2E8F0" font-size="10.2" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Java 21</text>
+    </g>
+    <g transform="translate(76, 142)">
+      <rect width="122" height="24" rx="12" fill="#0D1117" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="61" y="15.5" text-anchor="middle" fill="#E2E8F0" font-size="10.2" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Spring Boot 3.4</text>
+    </g>
+    <g transform="translate(206, 142)">
+      <rect width="108" height="24" rx="12" fill="#0D1117" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="54" y="15.5" text-anchor="middle" fill="#E2E8F0" font-size="10.2" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Cloud Gateway</text>
+    </g>
+    <g transform="translate(322, 142)">
+      <rect width="95" height="24" rx="12" fill="#0D1117" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="47.5" y="15.5" text-anchor="middle" fill="#E2E8F0" font-size="10.2" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Kafka KRaft</text>
+    </g>
+    <g transform="translate(425, 142)">
+      <rect width="54" height="24" rx="12" fill="#0D1117" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="27" y="15.5" text-anchor="middle" fill="#E2E8F0" font-size="10.2" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Redis</text>
+    </g>
+    <g transform="translate(487, 142)">
+      <rect width="88" height="24" rx="12" fill="#0D1117" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="44" y="15.5" text-anchor="middle" fill="#E2E8F0" font-size="10.2" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">PostgreSQL</text>
+    </g>
+    <g transform="translate(583, 142)">
+      <rect width="88" height="24" rx="12" fill="#0D1117" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="44" y="15.5" text-anchor="middle" fill="#E2E8F0" font-size="10.2" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Next.js 15</text>
+    </g>
+  </g>
+
+  <!-- Right Live Telemetry Graphic -->
+  <g transform="translate(888, 28)">
+    <rect width="276" height="170" rx="14" fill="#090D16" stroke="#334155" stroke-width="1"/>
+    <circle cx="20" cy="22" r="4" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="26" fill="#10B981" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">LIVE SSE • UP</text>
+    <text x="256" y="26" text-anchor="end" fill="#64748B" font-size="9.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">PROBES</text>
+    <!-- Animated Sparkline -->
+    <polyline points="20,108 54,102 82,78 110,94 138,68 166,84 196,56 226,72 256,62"
+              fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" filter="url(#gpGlow)"/>
+    <circle r="4" fill="#67E8F9" filter="url(#gpGlow)">
+      <animateMotion dur="3.4s" repeatCount="indefinite" path="M20,108 L54,102 L82,78 L110,94 L138,68 L166,84 L196,56 L226,72 L256,62"/>
+    </circle>
+    <line x1="20" y1="126" x2="256" y2="126" stroke="#1E293B" stroke-width="1"/>
+    <text x="20" y="148" fill="#94A3B8" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">GATEWAY: <tspan fill="#F8FAFC">:8080</tspan></text>
+    <text x="256" y="148" text-anchor="end" fill="#94A3B8" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">DLQ: <tspan fill="#22D3EE">MONITORED</tspan></text>
+  </g>
+</svg>
